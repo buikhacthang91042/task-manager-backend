@@ -12,6 +12,8 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
+//hello
+
 model User {
   userId            Int     @id @default(autoincrement())
   cognitoId         String  @unique
